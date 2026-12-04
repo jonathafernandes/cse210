@@ -4,6 +4,10 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Olá, Mundo! Este é o Projeto Tarefas.");
+        TarefaDeMatematica tarefaDeMatematica = new TarefaDeMatematica("7.3", "Problemas 8-19", "Jonatha", "Frações");
+        Console.WriteLine(tarefaDeMatematica.ObterListaDeTarefas());
+        
+        TarefaDeRedacao tarefaDeRedacao = new TarefaDeRedacao("As Causas da Segunda Guerra Mundial", "Maria Antunes", "História da Europa");
+        Console.WriteLine(tarefaDeRedacao.ObterInformacoesDaRedacao());
     }
 }
